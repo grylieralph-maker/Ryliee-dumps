@@ -1,7 +1,7 @@
-# Challenge #1 — Number Frequency Analyzer
+# Challenge #1: Number Frequency Analyzer
 
 **Date:** December 2, 2026  
-**Difficulty:** Easy–Medium
+**Difficulty:** Easy-Medium
 
 ## Class
 
