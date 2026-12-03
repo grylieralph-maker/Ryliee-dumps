@@ -32,7 +32,7 @@ public class WordFrequencyCounter {
 
 **Expected results:**
 - Total words: 7
-- Unique words: 5
+- Unique words: 4
 - java: 3
 - python: 2
 - ruby: 1
