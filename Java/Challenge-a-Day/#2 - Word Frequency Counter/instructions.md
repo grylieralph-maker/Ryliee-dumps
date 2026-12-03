@@ -27,15 +27,15 @@ public class WordFrequencyCounter {
 
 **Input array:**
 ```java
-{"java", "python", "java", "c", "python", "java", "html"}
+{"java", "python", "java", "ruby", "python", "java", "html"}
 ```
 
 **Expected results:**
 - Total words: 7
-- Unique words: 4
+- Unique words: 5
 - java: 3
 - python: 2
-- c: 1
+- ruby: 1
 - html: 1
 
 The order of the word counts may differ.
