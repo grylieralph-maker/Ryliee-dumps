@@ -22,4 +22,3 @@ Java/
 - **instructions.md**: challenge description, requirements, examples, constraints, date, and difficulty.
 - **Main.java**: your Java solution.
 
-Progress is measured by understanding and problem-solving, not just by the number of commits.
