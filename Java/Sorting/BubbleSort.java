@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Arrays;
 import java.util.ArrayList;
 
 public class BubbleSort{
@@ -7,7 +8,7 @@ public class BubbleSort{
 
         
         for (int i = 0; i<grades.size()-1;i++){
-            boolean ok = false;
+            boolean swapped = false;
             for (int j = 0;j<grades.size()-1-i;j++){
 
                 if (grades.get(j+1)>grades.get(j)){
@@ -15,12 +16,12 @@ public class BubbleSort{
                     grades.set(j,grades.get(j+1));
 
                     grades.set(j+1,temp);
-                    ok = true;
+                    swapped = true;
 
                     
                 }
                 
-            }if (!ok){
+            }if (!swapped){
                     break;}
                 
         }
