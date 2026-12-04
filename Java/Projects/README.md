@@ -1,5 +1,5 @@
 # Java Projects
 
-This folder contains organized Java projects.
+This folder contains my Java projects.
 
-Each project will have its own folder, keeping source files and related notes together.
+Each project is stored directly as a `.java` source file in this folder, without an extra folder for each project.
