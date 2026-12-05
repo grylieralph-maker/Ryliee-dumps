@@ -15,11 +15,11 @@ public class StudentInfo{
         boolean enrolled = input.nextBoolean();
 
         System.out.println("\n===== STUDENT PROFILE =====");
-        System.out.println("Name: "+name);
-        System.out.println("Age: "+ age);
-        System.out.println("Course: "+ course);
-        System.out.println("GPA: "+ gpa);
-        System.out.println("Enrolled: "+enrolled);
+        System.out.printf("Name: %s%n",name);
+        System.out.printf("Age: %d%n", age);
+        System.out.printf("Course: %s%n", course);
+        System.out.printf("GPA: %.2f%n", gpa);
+        System.out.printf("Enrolled: %b%n",enrolled);
         
     }
 }
