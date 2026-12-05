@@ -8,7 +8,7 @@ public class InventoryStockAnalyzer {
         
         int total = 0;
         int high = Integer.MIN_VALUE;      
-        String nhigh = "";
+        String highest_product = "";
         int no_stock = 0;
         
         products.put("Rice",25);
@@ -23,7 +23,7 @@ public class InventoryStockAnalyzer {
             total += product.getValue();
             if (product.getValue() > high){
                 high = product.getValue();
-                nhigh = product.getKey();
+                highest_product = product.getKey();
             
             
             }
@@ -32,9 +32,10 @@ public class InventoryStockAnalyzer {
             }
             System.out.println(product.getKey()+" : "+product.getValue());
         }
+        System.out.println();
         System.out.println("Total product types: "+products.size());
         System.out.println("Total units in stock: "+total);
-        System.out.println("Highest: "+ nhigh +" "+high);
+        System.out.println("Highest stock: "+ highest_product +" ("+high+")");
         System.out.println("Out of stock: "+no_stock);
     }
 }
