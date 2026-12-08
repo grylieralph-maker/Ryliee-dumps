@@ -19,7 +19,7 @@ public class WordLengthFrequencyAnalyzer {
         System.out.printf("Different word lengths: %d\n",lengths.size());  
         
         for(Map.Entry<Integer,Integer>len : lengths.entrySet()){
-            System.out.println("Length: "+len.getKey()+" : "+len.getValue());
+            System.out.println("Length "+len.getKey()+" : "+len.getValue());
             if(len.getValue() > highest){
                 highest = len.getValue();
             }
