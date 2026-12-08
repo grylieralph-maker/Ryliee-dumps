@@ -35,11 +35,11 @@ Total words: 10
 Different word lengths: 4
 
 Length 2: 1
-Length 3: 3
-Length 4: 4
+Length 3: 2
+Length 4: 5
 Length 5: 2
 
-Highest frequency: 4
+Highest frequency: 5
 Most common word length: 4
 ```
 
