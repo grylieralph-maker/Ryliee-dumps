@@ -24,7 +24,7 @@ public class ATMTransactionSimulator
 - If the user chooses Withdraw, ask for an amount and accept only amounts greater than zero and not greater than the current balance.
 - Subtract a valid withdrawal from the current balance.
 - Display the updated balance after every successful deposit or withdrawal.
-- Keep displaying the menu until the user chooses Exit.
+- Use a `do-while` loop to keep displaying the menu until the user chooses Exit.
 - Display a goodbye message when the program ends.
 - Display a clear message when the user enters an invalid menu choice or transaction amount.
 - Do not use OOP concepts, arrays, ArrayList, HashMap, or file handling.
@@ -91,6 +91,6 @@ Thank you for using our ATM!
 - Variables and data types
 - Arithmetic and assignment operators
 - if/else and else-if statements
-- for and while loops
+- do-while loops
 - Scanner
 - printf() for formatted output
