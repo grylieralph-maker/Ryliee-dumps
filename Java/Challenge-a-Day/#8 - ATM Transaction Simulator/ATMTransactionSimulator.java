@@ -17,25 +17,40 @@ public class ATMTransactionSimulator {
             choice = input.nextInt();
 
             if (choice == 1){
-                System.out.println("Current Balance: "+balance);
+                System.out.printf("Current Balance: %.2f",balance);
             }
             else if(choice == 2){
-                System.out.println("Enter deposit amount: ");
+                while(true){
+                System.out.print("Enter deposit amount: ");
                 amount = input.nextFloat();
-                balance+=amount;
-                System.out.println("Deposit Successful!");
-                System.out.printf("New Balance: %.2f\n\n",balance);
-                
+                if (amount <= 0){
+                    System.out.println("Invalid amount! Check your balance and try again.");
+                }
+                else{
+                    balance+=amount;
+                    System.out.println("Deposit Successful!");
+                    System.out.printf("New Balance: %.2f\n\n",balance);
+                    break;
+                }
             }
+            }        
             else if(choice == 3){
-                System.out.print("Enter withdrawal Amount: ");
+                while(true){
+                System.out.print("Enter withdrawal amount: ");
                 amount = input.nextFloat();
-                balance-=amount;
-                System.out.println("Withdrawal Successful!");
-                System.out.printf("New Balance: %.2f\n\n",balance);
+                if (amount <= 0 || amount > balance){
+                    System.out.println("Invalid amount! Check your balance and try again.");
+                }
+                else{
+                    balance-=amount;
+                    System.out.println("Withdrawal Successful!");
+                    System.out.printf("New Balance: %.2f\n\n",balance);
+                    break;
+            }
+        }
             }
             else if(choice == 4){
-                System.out.println("Thankyou for using our ATM");
+                System.out.println("Thank you for using our ATM");
             }
             else{
                 System.out.println("Invalid choice!");
@@ -44,4 +59,3 @@ public class ATMTransactionSimulator {
             
         }
     }
-
