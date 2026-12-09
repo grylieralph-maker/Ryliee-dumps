@@ -9,33 +9,40 @@
 public class ATMTransactionSimulator
 ```
 
-## Scenario
+## Rules
 
-Create a simple ATM program that lets a user check their balance, deposit money, withdraw money, or exit.
+- Start with an account balance of 5000.00.
+- Display an ATM menu with these choices:
+  1. Check Balance
+  2. Deposit
+  3. Withdraw
+  4. Exit
+- Ask the user to enter a menu choice.
+- If the user chooses Check Balance, display the current balance.
+- If the user chooses Deposit, ask for an amount and accept only amounts greater than zero.
+- Add a valid deposit to the current balance.
+- If the user chooses Withdraw, ask for an amount and accept only amounts greater than zero and not greater than the current balance.
+- Subtract a valid withdrawal from the current balance.
+- Display the updated balance after every successful deposit or withdrawal.
+- Keep displaying the menu until the user chooses Exit.
+- Display a goodbye message when the program ends.
+- Display a clear message when the user enters an invalid menu choice or transaction amount.
+- Do not use OOP concepts, arrays, ArrayList, HashMap, or file handling.
 
-## Starting Balance
+## Test Case
+
+Input:
 
 ```text
-5000.00
+1
+2
+1000
+3
+2000
+4
 ```
 
-## Requirements
-
-1. Display an ATM menu with these choices:
-   - Check Balance
-   - Deposit
-   - Withdraw
-   - Exit
-2. Ask the user to enter a menu choice.
-3. Check Balance: display the current balance.
-4. Deposit: ask for an amount. Accept only amounts greater than zero. Add a valid deposit to the balance.
-5. Withdraw: ask for an amount. Accept only amounts greater than zero and not greater than the current balance. Subtract a valid withdrawal from the balance.
-6. Display the updated balance after every successful deposit or withdrawal.
-7. Keep showing the menu until the user chooses Exit.
-8. Display a goodbye message when the program ends.
-9. Handle an invalid menu choice with a clear message.
-
-## Example Interaction
+Expected results:
 
 ```text
 ===== ATM MACHINE =====
@@ -47,29 +54,43 @@ Create a simple ATM program that lets a user check their balance, deposit money,
 Enter choice: 1
 Current Balance: 5000.00
 
+===== ATM MACHINE =====
+1. Check Balance
+2. Deposit
+3. Withdraw
+4. Exit
+
 Enter choice: 2
 Enter deposit amount: 1000
 Deposit successful!
 New Balance: 6000.00
+
+===== ATM MACHINE =====
+1. Check Balance
+2. Deposit
+3. Withdraw
+4. Exit
 
 Enter choice: 3
 Enter withdrawal amount: 2000
 Withdrawal successful!
 New Balance: 4000.00
 
+===== ATM MACHINE =====
+1. Check Balance
+2. Deposit
+3. Withdraw
+4. Exit
+
 Enter choice: 4
 Thank you for using our ATM!
 ```
 
-## Rules
+## Allowed Topics
 
-- Use the starting balance of 5000.00.
-- Use Scanner for user input.
-- Use a loop to keep the menu running.
-- Use conditional statements to process the user's choice and validate transaction amounts.
-- Do not use OOP concepts, arrays, ArrayList, HashMap, or file handling.
-- Do not copy the example interaction as fixed output. The program must respond to the user's actual input.
-
-## Class File
-
-Save your code as `ATMTransactionSimulator.java`.
+- Variables and data types
+- Arithmetic and assignment operators
+- if/else and else-if statements
+- for and while loops
+- Scanner
+- printf() for formatted output
