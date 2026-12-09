@@ -1,6 +1,6 @@
 # Challenge #9: Shopping Cart Checkout
 
-**Date:** December 9, 2026  
+**Date:** December 10, 2026  
 **Difficulty:** Medium
 
 ## Class Declaration
