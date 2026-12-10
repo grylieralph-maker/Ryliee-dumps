@@ -3,17 +3,35 @@ import java.util.Scanner;
 public class DailyExpenseCalculator {
     public static void main(String args[]){
         Scanner input = new Scanner(System.in);
-        
-        System.out.print("How many expenses? ");
-        int attempt = input.nextInt();
+        int attempt = 0; 
+        while (true){
+            System.out.print("How many expenses? ");
+            attempt = input.nextInt();
+            if(attempt <= 0){
+                System.out.println("Invalid input!");
+            }
+            else{
+                break;
+            }
+        }
         int[]expenses = new int[attempt];
         
         float total = 0;
         int higher = 0;
         for (int i = 0; i < attempt;i++){
-            System.out.printf("Enter expense %d: ",i+1);
-            int expense = input.nextInt();
-            expenses[i] = expense;
+            while (true){
+                System.out.printf("Enter expense %d: ",i+1);
+                    int expense = input.nextInt();
+                if(expense != 0){
+                    
+                    expenses[i] = expense;
+                    break;
+                }
+                else{
+                    System.out.println("Invalid input");
+                }
+            
+        }
         }
         float high = expenses[0];
         float low = expenses[0];
@@ -28,7 +46,7 @@ public class DailyExpenseCalculator {
             if(expenses[i] < low){
                 low = expenses[i];
             }
-            if(expenses[i] >= 500){
+            if(expenses[i] > 500){
                 higher++;
             }
         }
@@ -39,5 +57,6 @@ public class DailyExpenseCalculator {
         System.out.println("Higher than 500: "+higher);
         
         
-    }
+    
+}
 }
