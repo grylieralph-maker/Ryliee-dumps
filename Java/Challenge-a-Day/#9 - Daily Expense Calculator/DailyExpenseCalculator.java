@@ -22,7 +22,7 @@ public class DailyExpenseCalculator {
             while (true){
                 System.out.printf("Enter expense %d: ",i+1);
                     int expense = input.nextInt();
-                if(expense != 0){
+                if(expense <= 0){
                     
                     expenses[i] = expense;
                     break;
