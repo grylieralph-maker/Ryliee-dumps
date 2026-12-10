@@ -4,16 +4,40 @@ public class DailyExpenseCalculator {
     public static void main(String args[]){
         Scanner input = new Scanner(System.in);
         
-        System.out.print("Enter attempts: ");
+        System.out.print("How many expenses? ");
         int attempt = input.nextInt();
         int[]expenses = new int[attempt];
+        
+        float total = 0;
+        int higher = 0;
         for (int i = 0; i < attempt;i++){
-            System.out.print("Enter expenses: ");
+            System.out.printf("Enter expense %d: ",i+1);
             int expense = input.nextInt();
             expenses[i] = expense;
         }
+        float high = expenses[0];
+        float low = expenses[0];
+        System.out.println();
+        
         for (int i = 0; i<attempt; i++){
-            System.out.println(expenses[i]);
+            total += expenses[i];
+            System.out.printf("Expense %d: %d\n",i+1,expenses[i]);
+            if(expenses[i] > high){
+                high = expenses[i];
+            }
+            if(expenses[i] < low){
+                low = expenses[i];
+            }
+            if(expenses[i] >= 500){
+                higher++;
+            }
         }
+        System.out.println("\nTotal expense: "+total);
+        System.out.println("Average expense: "+(total / expenses.length));
+        System.out.println("Highest expense: "+high);
+        System.out.println("Lowest expense: "+low);
+        System.out.println("Higher than 500: "+higher);
+        
+        
     }
 }
