@@ -8,17 +8,18 @@ A collection of one Java programming challenge per day. All daily challenges bel
 Java/
 └── Challenge-a-Day/
     ├── README.md
-    ├── #1 - Challenge Name/
+    ├── #01 - Challenge Name/
     │   ├── instructions.md
     │   └── Main.java
-    ├── #2 - Challenge Name/
+    ├── #02 - Challenge Name/
     │   ├── instructions.md
     │   └── Main.java
     └── ...
 ```
 
+Challenge folders use zero-padded numbering so GitHub's alphabetical sorting displays them in numerical order.
+
 ## Files inside each challenge folder
 
 - **instructions.md**: challenge description, requirements, examples, constraints, date, and difficulty.
-- **Main.java**: your Java solution.
-
+- **Java source file**: your Java solution.
