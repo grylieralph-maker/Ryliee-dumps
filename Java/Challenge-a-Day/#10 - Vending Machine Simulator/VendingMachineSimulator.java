@@ -6,7 +6,7 @@ public class VendingMachineSimulator {
         Scanner input = new Scanner(System.in);
 
         float balance = 100;
-        boolean bought = false;
+        
         while(true){
             System.out.println("(1) View Balance\n(2) Buy Product\n(3) Exit\n");
             System.out.print("Enter choice: ");
@@ -24,14 +24,14 @@ public class VendingMachineSimulator {
                     case "2":{
                         
                         while(true){
-                            System.out.println("(1) Chips: ₱15.00\n(2) Biscuits: ₱20.00\n(3) Soda: ₱25.00\n(4) Chocolates: ₱30.00 \n(5) Sandwich: ₱40.00");
+                            System.out.println("(1) Chips: ₱15.00\n(2) Biscuits: ₱20.00\n(3) Soda: ₱25.00\n(4) Chocolate: ₱30.00 \n(5) Sandwich: ₱40.00");
                             System.out.print("Choose a product:  ");
                             String product = input.nextLine();
 
                             switch(product){
                                 case "1":{
                                     if(balance <=0 || balance < 15){
-                                        System.out.println("Infuficent balance!");
+                                        System.out.println("Insufficient balance!");
                                             }
                                     else{
                                     System.out.println("Purchase successful! You bought Chips");
@@ -62,7 +62,7 @@ public class VendingMachineSimulator {
                                      if(balance <=0 || balance < 30){
                                         System.out.println("Infuficent balance!");}
                                      else{
-                                    System.out.println("Purchase successful! You bought Chocolates");
+                                    System.out.println("Purchase successful! You bought Chocolate");
                                     System.out.printf("Remaining balance: ₱%.2f\n",(balance -= 30));}
                                      
                                      break;
