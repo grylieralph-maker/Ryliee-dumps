@@ -17,3 +17,6 @@ HashMap Methods, remove(), isEmpty(), Method Arguments
 
 11/27/26:
 HashMap Iteration, getOrDefault(), Counting, Value Updating, Lowest Value Logic, Type Casting
+
+12/16/26:
+2D Arrays, Jagged Arrays, Enhanced For-Loop Traversal of Nested Arrays
