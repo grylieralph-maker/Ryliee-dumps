@@ -1,0 +1,46 @@
+# Mini Inventory Management System
+
+## Project Goal
+
+Create a console-based inventory management system using a HashMap. Each product name is a key, and its available quantity is the value.
+
+## Starting Inventory
+
+Use these initial products:
+
+| Product | Quantity |
+|---|---:|
+| Rice | 25 |
+| Milk | 12 |
+| Bread | 8 |
+| Coffee | 15 |
+
+## Required Features
+
+Create a repeating menu with these options:
+
+1. Add a product
+2. Update a product quantity
+3. Search for a product
+4. Remove a product
+5. Display all products
+6. Display the number of product types
+7. Exit
+
+## Requirements
+
+- Use `HashMap<String, Integer>` to store products and quantities.
+- Use `Scanner` to receive user input.
+- Use a `while` loop and `switch` statement for the menu.
+- Use `entrySet()` to display each product with its quantity.
+- Reject negative quantities.
+- Do not use arrays, ArrayLists, nested collections, or OOP concepts.
+- Keep the program logic inside `main()`. Do not create additional methods yet.
+
+## Development Workflow
+
+Build one feature at a time. Before coding, explain your algorithm in your own words. Test each feature before moving to the next one.
+
+## Important
+
+Do not copy a complete solution. The goal is to plan, implement, test, and debug the project independently.
