@@ -37,6 +37,14 @@ public class MiniInventoryManagementSystem {
         switch(choice){
                 
             case 1:{
+                System.out.print("Enter product name: ");
+                String productName = input.nextLine();
+                
+                System.out.print("Enter quantity: ");
+                int quantity = input.nextInt();
+                
+                inventory.put(productName, quantity);
+                break;
                 
             }
             case 2:{
@@ -49,6 +57,9 @@ public class MiniInventoryManagementSystem {
                 
             }
             case 5:{
+                for(Map.Entry<String, Integer> product : inventory.entrySet()){
+                    System.out.printf("%s : %d\n",product.getKey(), product.getValue());
+                }
                 
             }
             case 6:{
