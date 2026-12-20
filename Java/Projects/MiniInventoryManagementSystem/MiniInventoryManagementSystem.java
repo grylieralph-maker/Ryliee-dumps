@@ -37,6 +37,7 @@ public class MiniInventoryManagementSystem {
         switch(choice){
                 
             case 1:{
+                input.nextLine();
                 System.out.print("Enter product name: ");
                 String productName = input.nextLine();
                 
@@ -44,11 +45,40 @@ public class MiniInventoryManagementSystem {
                 int quantity = input.nextInt();
                 
                 inventory.put(productName, quantity);
+
+                System.out.printf("\n%s is added.\n\n",productName);
                 break;
                 
             }
             case 2:{
                 
+                System.out.println("\n=== UPDATE PRODUCT===");
+                input.nextLine();
+                while(true){
+                    
+                    System.out.print("Enter product name: ");
+                    String change = input.nextLine();
+                    
+                
+                    if(inventory.containsKey(change)){
+                        while(true){
+                            
+                            System.out.print("Enter product quantity: ");
+                            int changeQuantity = input.nextInt();
+                        if(changeQuantity > 0){
+                            inventory.put(change,changeQuantity);
+                            break;
+                        }
+                        else{
+                            System.out.println("Invalid input");
+                        }}
+                        break;
+                    }
+                    else{
+                        System.out.println("Product not found!");
+                        
+                    }
+                }break;
             }
             case 3:{
                 
@@ -60,7 +90,8 @@ public class MiniInventoryManagementSystem {
                 for(Map.Entry<String, Integer> product : inventory.entrySet()){
                     System.out.printf("%s : %d\n",product.getKey(), product.getValue());
                 }
-                
+                System.out.println();
+                break;
             }
             case 6:{
                 
