@@ -45,14 +45,6 @@ Calculator closed.
 - Do not use arrays, collections, methods, or OOP concepts beyond the required class and `main`.
 - Exception handling (`try-catch`) is not required yet. We will study it separately.
 
-## Algorithm / approach explanation
-
-Before coding, explain your planned steps in your own words. Include:
-- How you will get the numbers and operator.
-- How you will decide which operation to perform.
-- How you will handle an invalid operator and division by zero.
-- How your loop will allow another calculation.
-
 ## Test cases
 
 Try at least these cases:
