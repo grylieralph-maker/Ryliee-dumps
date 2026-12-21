@@ -62,8 +62,7 @@ public class MiniInventoryManagementSystem {
                 
                     if(inventory.containsKey(change)){
                         while(true){
-                            
-                            System.out.print("Enter product quantity: ");
+                            try{                            System.out.print("Enter product quantity: ");
                             int changeQuantity = input.nextInt();
                         if(changeQuantity > 0){
                             inventory.put(change,changeQuantity);
@@ -71,6 +70,11 @@ public class MiniInventoryManagementSystem {
                         }
                         else{
                             System.out.println("Invalid input");
+                        }}catch(InputMismatchException e){
+                                System.out.println("Invalid input.");
+                                input.next();
+                                continue;
+                                
                         }}
                         break;
                     }
@@ -81,10 +85,38 @@ public class MiniInventoryManagementSystem {
                 }break;
             }
             case 3:{
+                System.out.println("===SEARCH PRODUCT===");
+                while(true){
+                    
+                    System.out.print("Enter product name: ");
+                    String searchName = input.nextLine();
+                    if(inventory.containsKey(searchName)){
+                         System.out.println(searchName+" : "+inventory.get(searchName));
+                        break;
+                    }
+                    else{
+                        System.out.println("Product not found");
+                    }
+                }}
                 
-            }
+            
             case 4:{
+                System.out.println("\n===REMOVE PRODUCT===");
+                input.nextLine();
+                while(true){
+                    
+                    System.out.print("Enter product name: ");
+                    String remove = input.nextLine();
+                    
                 
+                    if(inventory.containsKey(remove)){
+                        inventory.remove(remove);
+                        break;
+                    }
+                    else{
+                        System.out.println("Product not found!");
+                    }
+                }
             }
             case 5:{
                 for(Map.Entry<String, Integer> product : inventory.entrySet()){
