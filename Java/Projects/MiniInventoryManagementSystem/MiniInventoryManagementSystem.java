@@ -126,7 +126,9 @@ public class MiniInventoryManagementSystem {
                 break;
             }
             case 6:{
-                
+                System.out.println("Total product types: "+inventory.size());
+                break;
+                System.out.println();
             }
             default:{
                 System.out.println("Invalid choice! Try again.");
