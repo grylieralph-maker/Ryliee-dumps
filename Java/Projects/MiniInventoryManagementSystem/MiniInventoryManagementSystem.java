@@ -38,18 +38,35 @@ public class MiniInventoryManagementSystem {
                 
             case 1:{
                 input.nextLine();
+            while(true){    
                 System.out.print("Enter product name: ");
                 String productName = input.nextLine();
-                
-                System.out.print("Enter quantity: ");
-                int quantity = input.nextInt();
-                
-                inventory.put(productName, quantity);
 
-                System.out.printf("\n%s is added.\n\n",productName);
-                break;
+                if(inventory.containsKey(productName)){
+                    System.out.println("Product already exist.");
+                    continue;
+                }
+                else{
                 
-            }
+            while(true){
+                try{
+                    System.out.print("Enter quantity: ");
+                    int quantity = input.nextInt();
+                    
+                    inventory.put(productName, quantity);
+    
+                    System.out.printf("\n%s is added.\n\n",productName);
+                    break;
+                    
+            }catch(InputMismatchException e){
+                System.out.println("Invalid input");
+                input.next();
+                continue;
+            }}break;}
+                }
+                break;
+            }  
+            
             case 2:{
                 
                 System.out.println("\n=== UPDATE PRODUCT===");
@@ -75,15 +92,18 @@ public class MiniInventoryManagementSystem {
                                 input.next();
                                 continue;
                                 
-                        }}
-                        break;
-                    }
-                    else{
-                        System.out.println("Product not found!");
+                        }break;
                         
-                    }
-                }break;
+                        }
+                    
+                    
+                        
+                    
+                }else{
+                    System.out.println("Product not found!");
+                    }break;}
             }
+                break;
             case 3:{
                 System.out.println("===SEARCH PRODUCT===");
                 while(true){
@@ -97,7 +117,8 @@ public class MiniInventoryManagementSystem {
                     else{
                         System.out.println("Product not found");
                     }
-                }}
+                }break;
+            }
                 
             
             case 4:{
@@ -117,6 +138,7 @@ public class MiniInventoryManagementSystem {
                         System.out.println("Product not found!");
                     }
                 }
+                break;
             }
             case 5:{
                 for(Map.Entry<String, Integer> product : inventory.entrySet()){
@@ -127,8 +149,10 @@ public class MiniInventoryManagementSystem {
             }
             case 6:{
                 System.out.println("Total product types: "+inventory.size());
-                break;
+
                 System.out.println();
+                break;
+                
             }
             default:{
                 System.out.println("Invalid choice! Try again.");
