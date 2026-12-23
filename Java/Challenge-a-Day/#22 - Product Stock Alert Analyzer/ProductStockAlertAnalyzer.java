@@ -11,6 +11,32 @@ public class ProductStockAlertAnalyzer {
         inventory.put("Folder", 7);
         inventory.put("Eraser", 2);
 
-        // Write your solution below.
+        int totalQuantity = 0;
+        int lowStocks = 0;
+
+        System.out.println("=== ALL PRODUCTS ===");
+        for (Map.Entry<String, Integer> items : inventory.entrySet()) {
+            System.out.println(items.getKey() + " - " + items.getValue());
+        }
+
+        System.out.println("\n=== LOW STOCK PRODUCT ===");
+        for (Map.Entry<String, Integer> product : inventory.entrySet()) {
+            totalQuantity += product.getValue();
+
+            if (product.getValue() <= 5) {
+                System.out.println(product.getKey() + " - " + product.getValue());
+                lowStocks++;
+            }
+        }
+
+        System.out.println("\n=== OUT OF STOCK ===");
+        for (Map.Entry<String, Integer> item : inventory.entrySet()) {
+            if (item.getValue() == 0) {
+                System.out.println(item.getKey());
+            }
+        }
+
+        System.out.println("\nTotal inventory quantity: " + totalQuantity);
+        System.out.println("Number of low stock product: " + lowStocks);
     }
 }
