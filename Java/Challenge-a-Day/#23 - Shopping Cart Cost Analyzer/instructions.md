@@ -45,7 +45,7 @@ cart.add("Eraser");
 
 ## Expected results
 
-- Subtotal: 83
+- Subtotal: 73
 - Unavailable entries: 1
 - Unavailable product: Glue
 
