@@ -42,10 +42,10 @@ The columns represent Java, Mathematics, and Science, in that order.
 
 - Student totals: 253, 251, 266, 222
 - Student averages: 84.33, 83.67, 88.67, 74.00
-- Passing students in Java: 3
-- Passing students in Mathematics: 4
+- Passing students in Java: 2
+- Passing students in Mathematics: 3
 - Passing students in Science: 4
 - Highest class subject total: Science, 338
-- Students who passed all three subjects: 3
+- Students who passed all three subjects: 2
 
 **Note:** Calculate averages using a floating-point value so the decimal portion is not lost.
